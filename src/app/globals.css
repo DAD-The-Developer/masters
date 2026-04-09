@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-augusta-green: #006747;
+  --color-augusta-dark: #004d35;
+  --color-augusta-fairway: #2d8659;
+  --color-augusta-gold: #c8a951;
+  --color-augusta-cream: #faf8f0;
+  --color-augusta-sand: #e8dcc8;
+  --color-augusta-light: #f0ebe0;
+  --font-serif: Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+body {
+  background: var(--color-augusta-cream);
+  color: #1a1a1a;
+  font-family: var(--font-sans);
+}
+
+/* Smooth expand/collapse animation */
+.expand-grid {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.35s ease-in-out;
+}
+
+.expand-grid.expanded {
+  grid-template-rows: 1fr;
+}
+
+.expand-grid > div {
+  overflow: hidden;
+}
+
+/* Smooth transitions for interactive elements */
+.card-hover {
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.card-hover:hover {
+  box-shadow: 0 8px 25px rgba(0, 103, 71, 0.12);
+  transform: translateY(-1px);
+}
+
+/* Gold shimmer for #1 rank */
+@keyframes gold-shimmer {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.85; }
+}
+
+.rank-gold {
+  animation: gold-shimmer 3s ease-in-out infinite;
+}
