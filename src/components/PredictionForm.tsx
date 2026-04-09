@@ -150,7 +150,7 @@ export default function PredictionForm() {
     <form onSubmit={handleSubmit} className="bg-white rounded-xl shadow-md border border-augusta-sand/50 overflow-hidden">
       <div className="bg-augusta-green px-6 py-4">
         <h3 className="font-serif text-xl font-bold text-white">Your Top 10 Picks</h3>
-        <p className="text-white/70 text-sm mt-1">Predict who will finish in the top 10 at the 2025 Masters</p>
+        <p className="text-white/70 text-sm mt-1">Predict who will finish in the top 10 at the 2026 Masters</p>
       </div>
 
       <div className="p-6 space-y-4">

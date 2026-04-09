@@ -155,7 +155,7 @@ export const predictions: Player[] = [
       recentForm: "Won Zozo Championship, T3 at Genesis Invitational, T5 at WGC-Match Play",
     },
     reasoning:
-      "Morikawa is the best iron player in golf — his GIR% leads the PGA Tour and that's exactly what Augusta demands. He's a two-time major winner (Open Championship, PGA) with ice in his veins under pressure. After a T3 at the 2024 Masters, he knows he belongs in contention here. The knock has always been his putting on slow surfaces, but he's made significant strides with the flat stick in 2025. When you hit 73% of greens in regulation at Augusta, you're going to have a lot of birdie looks — and his putting improvement means he's converting more of them.",
+      "Morikawa is the best iron player in golf — his GIR% leads the PGA Tour and that's exactly what Augusta demands. He's a two-time major winner (Open Championship, PGA) with ice in his veins under pressure. After a T3 at the 2024 Masters, he knows he belongs in contention here. The knock has always been his putting on slow surfaces, but he's made significant strides with the flat stick in 2026. When you hit 73% of greens in regulation at Augusta, you're going to have a lot of birdie looks — and his putting improvement means he's converting more of them.",
   },
   {
     rank: 6,
@@ -233,7 +233,7 @@ export const predictions: Player[] = [
       recentForm: "Won Nedbank Golf Challenge, T4 at Dubai Desert Classic, T8 at THE PLAYERS",
     },
     reasoning:
-      "Fleetwood has quietly become one of the most consistent performers in major championships, with top-20 finishes in 8 of his last 12 major starts. His course management at Augusta is elite — he doesn't try to overpower the course, instead relying on precision and creativity. His putting has been a revelation in 2025, ranking in the top 15 on tour in SG: Putting. At 34, he's in the peak of his career and playing with the confidence of someone who knows a major breakthrough is coming. Augusta's premium on approach play and scrambling suits his game perfectly.",
+      "Fleetwood has quietly become one of the most consistent performers in major championships, with top-20 finishes in 8 of his last 12 major starts. His course management at Augusta is elite — he doesn't try to overpower the course, instead relying on precision and creativity. His putting has been a revelation in 2026, ranking in the top 15 on tour in SG: Putting. At 34, he's in the peak of his career and playing with the confidence of someone who knows a major breakthrough is coming. Augusta's premium on approach play and scrambling suits his game perfectly.",
   },
   {
     rank: 9,
@@ -259,7 +259,7 @@ export const predictions: Player[] = [
       recentForm: "Won The Sentry, T5 at Genesis Invitational, T12 at THE PLAYERS",
     },
     reasoning:
-      "Matsuyama knows Augusta National as well as almost anyone in the field — 12 appearances, a win in 2021, and a record that includes five top-10 finishes. His iron play is among the best in the world (consistently top 10 in SG: Approach), and at Augusta, that's the skill that matters most. The concern has always been his putting, but he's learned to manage Augusta's greens through sheer experience and repetition. His win at The Sentry to open 2025 showed he's still capable of running away from world-class fields. He's a quiet threat that the betting market often undervalues.",
+      "Matsuyama knows Augusta National as well as almost anyone in the field — 12 appearances, a win in 2021, and a record that includes five top-10 finishes. His iron play is among the best in the world (consistently top 10 in SG: Approach), and at Augusta, that's the skill that matters most. The concern has always been his putting, but he's learned to manage Augusta's greens through sheer experience and repetition. His win at The Sentry to open 2026 showed he's still capable of running away from world-class fields. He's a quiet threat that the betting market often undervalues.",
   },
   {
     rank: 10,

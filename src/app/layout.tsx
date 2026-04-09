@@ -4,13 +4,13 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "2025 Masters Predictions | Top 10 Expert Picks",
+  title: "2026 Masters Predictions | Top 10 Expert Picks",
   description:
-    "Expert predictions for the 2025 Masters Tournament at Augusta National. Detailed stats, analysis, and reasoning for each pick. Make your own predictions and compare with the community.",
+    "Expert predictions for the 2026 Masters Tournament at Augusta National. Detailed stats, analysis, and reasoning for each pick. Make your own predictions and compare with the community.",
   openGraph: {
-    title: "2025 Masters Predictions | Top 10 Expert Picks",
+    title: "2026 Masters Predictions | Top 10 Expert Picks",
     description:
-      "Expert predictions for the 2025 Masters at Augusta National. Stats, analysis, and community picks.",
+      "Expert predictions for the 2026 Masters at Augusta National. Stats, analysis, and community picks.",
     type: "website",
   },
 };

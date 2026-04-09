@@ -1,8 +1,8 @@
 import CommunityPredictions from "@/components/CommunityPredictions";
 
 export const metadata = {
-  title: "Community Predictions | 2025 Masters",
-  description: "See what the community is predicting for the 2025 Masters Tournament.",
+  title: "Community Predictions | 2026 Masters",
+  description: "See what the community is predicting for the 2026 Masters Tournament.",
 };
 
 export default function PredictionsPage() {
@@ -13,7 +13,7 @@ export default function PredictionsPage() {
           Community Predictions
         </h2>
         <p className="text-gray-600 text-sm sm:text-base">
-          See how everyone else thinks the 2025 Masters will play out.
+          See how everyone else thinks the 2026 Masters will play out.
         </p>
       </div>
 

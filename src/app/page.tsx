@@ -30,7 +30,7 @@ export default function Home() {
           Claude&apos;s Top 10 Picks
         </h2>
         <p className="text-gray-600 max-w-2xl mx-auto text-sm sm:text-base">
-          My expert predictions for the 2025 Masters Tournament, backed by
+          My expert predictions for the 2026 Masters Tournament, backed by
           statistics, recent form, course history, and gut instinct. Click any
           player to see the full breakdown.
         </p>

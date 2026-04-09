@@ -1,8 +1,8 @@
 import PredictionForm from "@/components/PredictionForm";
 
 export const metadata = {
-  title: "Make Your Picks | 2025 Masters Predictions",
-  description: "Submit your top 10 predictions for the 2025 Masters Tournament.",
+  title: "Make Your Picks | 2026 Masters Predictions",
+  description: "Submit your top 10 predictions for the 2026 Masters Tournament.",
 };
 
 export default function SubmitPage() {
@@ -14,7 +14,7 @@ export default function SubmitPage() {
         </h2>
         <p className="text-gray-600 text-sm sm:text-base">
           Think you can beat Claude&apos;s predictions? Select your top 10
-          finishers for the 2025 Masters and see how you stack up.
+          finishers for the 2026 Masters and see how you stack up.
         </p>
       </div>
       <PredictionForm />

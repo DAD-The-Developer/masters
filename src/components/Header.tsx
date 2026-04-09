@@ -16,7 +16,7 @@ export default function Header() {
                 The Masters
               </h1>
               <p className="text-augusta-gold font-serif text-sm sm:text-lg mt-1">
-                2025 Tournament Predictions
+                2026 Tournament Predictions
               </p>
             </Link>
             {/* Mobile menu button */}
@@ -52,7 +52,7 @@ export default function Header() {
       )}
       <div className="max-w-5xl mx-auto px-4 py-2 text-center">
         <p className="text-xs sm:text-sm text-white/70">
-          Augusta National Golf Club &middot; April 10-13, 2025
+          Augusta National Golf Club &middot; April 9-12, 2026
         </p>
       </div>
     </header>
